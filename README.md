@@ -30,6 +30,7 @@
 
 * **Письмо** — [`docs/2026-12-27-methodological-letter.md`](docs/2026-12-27-methodological-letter.md).
   Одна страница, три проверки, один вопрос.
+* **Итоги всего цикла** — [`docs/2026-12-27-cycle-summary.md`](docs/2026-12-27-cycle-summary.md). Одиннадцать отзывов, четыре ошибки в коде, чему это научило.
 * **Свод по виткам R7–R23** — [`docs/2026-12-26-series-summary-r7-r23.md`](docs/2026-12-26-series-summary-r7-r23.md).
 * **Внешняя рецензия, обрушившая выводы** — [`docs/2026-12-27-review-round-2.md`](docs/2026-12-27-review-round-2.md).
 * **Сверка с картами** — [`docs/2026-12-27-r31-map-density-results.md`](docs/2026-12-27-r31-map-density-results.md).
